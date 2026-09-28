@@ -7,6 +7,14 @@ claude
 ### C64
 <img width="384" height="272" alt="claude" src="https://github.com/user-attachments/assets/035d9a78-929a-444f-933f-d4c9de993e16" />
 
+## cmatrix
+```bash
+brew install cmatrix
+cmatrix -u 10
+```
+
+<video src="https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698" controls="controls" style="max-width: 100%;"></video>
+
 ## lynx
 ```bash
 brew install lynx

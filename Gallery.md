@@ -1,3 +1,5 @@
+Screenshots and video captured from VICE.
+
 ## claude
 ```bash
 brew install claude-code
@@ -13,7 +15,11 @@ brew install cmatrix
 cmatrix -u 10
 ```
 
-<video src="https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698" controls="controls" style="max-width: 100%;"></video>
+<video width="100%" controls>
+  <source src="https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698" type="video/mp4">
+</video>
+
+[Video](https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698)
 
 ## lynx
 ```bash

@@ -15,10 +15,7 @@ brew install cmatrix
 cmatrix -u 10
 ```
 
-<video width="100%" controls>
-  <source src="https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698" type="video/mp4">
-</video>
-
+### C64
 [Video](https://github.com/user-attachments/assets/6e2a12d4-32ca-48e4-a44c-7d952175e698)
 
 ## lynx
